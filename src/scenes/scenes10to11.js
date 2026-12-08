@@ -137,7 +137,7 @@ export function initScenes10to11(petals, prefersReducedMotion) {
     // Preload Scene 10 assets so entry begins immediately with zero delay
     [
       '/assets/p10-bride.webp',
-      '/assets/bike-body.webp',
+      '/assets/bike-body.webp?v=3',
       '/assets/bike-wheel.webp',
       '/assets/p10-plant-1.webp',
       '/assets/p10-plant-2.webp',

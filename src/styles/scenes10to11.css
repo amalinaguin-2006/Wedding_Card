@@ -54,9 +54,9 @@
 
 .s10-groom-wrap {
   position: absolute;
-  bottom: 8%;
-  left: -1%;
-  width: 131%;
+  bottom: 12.5%;
+  left: 6.5%;
+  width: 68%;
   z-index: 4;
   pointer-events: none;
   user-select: none;
@@ -66,7 +66,7 @@
 .s10-bike-chassis {
   position: relative;
   width: 100%;
-  aspect-ratio: 669 / 373;
+  aspect-ratio: 971 / 887;
   will-change: transform;
 }
 
@@ -91,15 +91,15 @@
 }
 
 .s10-wheel-slot--rear {
-  left: 16.92%;
-  top: 80.75%;
-  width: 17.52%;
+  left: 18.33%;
+  top: 79.82%;
+  width: 33.78%;
 }
 
 .s10-wheel-slot--front {
-  left: 52.57%;
-  top: 81.50%;
-  width: 18.54%;
+  left: 83.21%;
+  top: 81.62%;
+  width: 33.78%;
 }
 
 .s10-wheel {
@@ -331,11 +331,11 @@
     right: auto;
     width: clamp(230px, 21vw, 340px);
   }
-  /* Groom & bike at lower left (~30% bigger, anchored from bottom) */
+  /* Groom & bike at lower left (same visible width & ground line for 971:887 bike-body) */
   .s10-groom-wrap {
-    bottom: 6%;
-    left: 14%;
-    width: clamp(442px, 44vw, 676px);
+    bottom: 10.3%;
+    left: 16.5%;
+    width: clamp(230px, 23vw, 355px);
   }
   /* Desktop plant positions */
   .s10-plant--corner-tl {

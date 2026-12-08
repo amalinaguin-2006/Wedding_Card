@@ -112,12 +112,12 @@
 
 .s5-groom-img {
   position: absolute;
-  top: 0;
+  bottom: 2.1%;
   left: 50%;
-  height: 100%;
+  height: 93%;
   width: auto;
   max-width: none;
-  transform: translateX(-27.5%);
+  transform: translateX(-50%);
   pointer-events: none;
   user-select: none;
 }
