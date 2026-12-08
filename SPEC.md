@@ -41,13 +41,13 @@ Text: শ্রী শ্রী প্রজাপতয়ে নমঃ
 Text: মহাশয়/ মহাশয়া, | আগামী, | 12 · 02 · 2027 | ২৮ · মাঘ · ১৪৩৩ | শুক্রবার
 
 **4.** Groom's father pans in from the left, then his name; then এবং; then the mother pans in from the right with her name; then জ্যেষ্ঠপুত্র.
-Text: শ্রী পঙ্কজ চক্রবর্তী | এবং | শ্রীমতী অনুশ্রী চক্রবর্তী | জ্যেষ্ঠপুত্র
+Text: শ্রী পঙ্কজ চক্রবর্ত্তী | এবং | শ্রীমতী অনুশ্রী চক্রবর্ত্তী | জ্যেষ্ঠপুত্র
 
 **4B.** Elder brother grows outward from the centre (gentle breathe-out zoom) matching Scene 5 groom character height and baseline, then Line 1 (parents' name size), then Line 2 (matches "জ্যেষ্ঠপুত্র", single line on mobile). Holds to read, then fades out completely before Scene 5 enters.
-Text: অভ্রনীল চক্রবর্তী-র | জ্যেষ্ঠ ভ্রাতা (দাদা)
+Text: অভ্রনীল চক্রবর্ত্তী-র | জ্যেষ্ঠ ভ্রাতা (দাদা)
 
 **5.** Groom grows outward from the centre (breathe-out zoom), then his name, then the suffix. Then the groom's family picture appears, shrinks to the upper left and becomes slightly blurred and faded.
-Text: শ্রীমান পবিত্রার্ঘ্য চক্রবর্তী | -এর সহিত
+Text: শ্রীমান পবিত্রার্ঘ্য চক্রবর্ত্তী | -এর সহিত
 
 **6.** Groom's family stays upper left. Bride's father pans in from the left with name, then এবং, then mother from the right with name, then একমাত্র, then কন্যা.
 Text: শ্রী রবি শঙ্কর ব্যানার্জ্জী | এবং | শ্রীমতী বাণী ব্যানার্জ্জী | একমাত্র | কন্যা
@@ -59,8 +59,8 @@ Text: কল্যাণীয়া ঐন্দ্রিলা ব্যান
 
 **9.** At the start, the red cloth enters from the left and the off-white cloth from the right at the same time; they meet at the centre and become the tied knot (cross-fade to the knot image at the meeting moment). Then শুভ বিবাহ appears. Then both family pictures and both information boxes (topor above the groom's box, mukut above the bride's box). Optional very slow moving border. The groom's family has four people; the fourth is his brother.
 Bengali:
-- Heading: শুভ বিবাহ | চক্রবর্তী পরিবার | ব্যানার্জ্জী পরিবার
-- Groom box: কল্যাণীয় পবিত্রার্ঘ্য চক্রবর্তী / পিতা : শ্রী পঙ্কজ চক্রবর্তী / মাতা : শ্রীমতী অনুশ্রী চক্রবর্তী / ভাই : অভ্রনীল চক্রবর্তী / ঠিকানা : স্থান- অনুর বাড়ি, মণিরামপুর, ডাকঘর- মণিরামপুর, জেলা- হুগলি, পিন- ৭১২৩০৪
+- Heading: শুভ বিবাহ | চক্রবর্ত্তী পরিবার | ব্যানার্জ্জী পরিবার
+- Groom box: কল্যাণীয় পবিত্রার্ঘ্য চক্রবর্ত্তী / পিতা : শ্রী পঙ্কজ চক্রবর্ত্তী / মাতা : শ্রীমতী অনুশ্রী চক্রবর্ত্তী / ভাই : অভ্রনীল চক্রবর্ত্তী / ঠিকানা : স্থান- অনুর বাড়ি, মণিরামপুর, ডাকঘর- মণিরামপুর, জেলা- হুগলি, পিন- ৭১২৩০৪
 - Bride box: কল্যাণীয়া ঐন্দ্রিলা ব্যানার্জ্জী / পিতা : শ্রী রবি শঙ্কর ব্যানার্জ্জী / মাতা : শ্রীমতী বাণী ব্যানার্জ্জী / ঠিকানা : গ্রাম- হাঁসনান, ডাকঘর- মাকালপুর, থানা- দাদপুর, জেলা- হুগলি, পিন- ৭১২৩০৫
 
 English:

@@ -59,7 +59,7 @@ async function checkViewport(browser, name, viewport, isMobile) {
   if (metrics.scrollWidth > metrics.innerWidth) throw new Error(`Overflow at ${name}`);
   if (Math.abs(metrics.groomBox.w - metrics.brideBox.w) > 2) throw new Error(`Box widths differ at ${name}: ${metrics.groomBox.w} vs ${metrics.brideBox.w}`);
   if (Math.abs(metrics.groomBox.h - metrics.brideBox.h) > 2) throw new Error(`Box heights differ at ${name}: ${metrics.groomBox.h} vs ${metrics.brideBox.h}`);
-  if (metrics.groomLead !== 'কল্যাণীয় পবিত্রার্ঘ্য চক্রবর্তী') throw new Error(`Wrong groom name: ${metrics.groomLead}`);
+  if (metrics.groomLead !== 'কল্যাণীয় পবিত্রার্ঘ্য চক্রবর্ত্তী') throw new Error(`Wrong groom name: ${metrics.groomLead}`);
 
   if (!isMobile) {
     if (Math.abs(metrics.groomBox.top - metrics.brideBox.top) > 2) throw new Error(`Desktop box tops misaligned at ${name}`);
